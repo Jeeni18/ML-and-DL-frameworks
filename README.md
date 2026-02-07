@@ -21,7 +21,7 @@ This repository contains **Jupyter notebooks demonstrating practical machine lea
 ## How to Use
 
 1. Clone the repository:
-   git clone <https://github.com/Jeeni18/ML-and-DL-frameworksk>
+   git clone <https://github.com/Jeeni18/ML-and-DL-frameworks.git>
 
 2. Open the Jupyter notebooks in Jupyter Lab or Jupyter Notebook.
 
